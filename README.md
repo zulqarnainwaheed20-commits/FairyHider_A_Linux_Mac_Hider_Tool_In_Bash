@@ -43,7 +43,7 @@ Featuring a colorful fairy-inspired terminal interface, FairyHider provides simp
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/FairyHider.git
+git clone "Link To github"
 ```
 
 Enter the project directory:
